@@ -1,0 +1,1 @@
+Al consultar GET /reportes, el servidor muestra todos los reportes registrados previamente mediante POST mientras el servidor esté encendido.
